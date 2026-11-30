@@ -170,7 +170,7 @@ flowchart LR
 ## 8. 폴더 구조
 
 ```
-8th-project-jikyeojwo-homez/
+26-2-project-team2-homez/
 ├── README.md
 ├── requirements.txt
 ├── data/
@@ -188,8 +188,6 @@ flowchart LR
 │   ├── README.md                     # 서비스 소개 · 구조 · 공개 범위
 │   ├── core_logic.js                 # 핵심 계산 함수
 │   └── screenshots/
-└── reports/
-    └── 최종발표.pdf
 ```
 
 > 계약 원본 `전세원본.xlsx`(약 70MB)는 용량 때문에 [Releases](../../releases)에 첨부했습니다.
