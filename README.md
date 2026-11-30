@@ -142,8 +142,6 @@ flowchart LR
 
 ## 6. 서비스
 
-**지켜줘! 홈즈** · [[[바로 써 보기](https://배포주소.netlify.app) · 자세한 설명은 [app/README.md](app/README.md)](https://team2homez.netlify.app/)](https://team2homez.netlify.app/)
-
 | 진단 | 2년 여정 | 줄다리기 | 만기 이후 | 방어막 |
 |---|---|---|---|---|
 | <img src="app/screenshots/01_진단.png" width="150"> | <img src="app/screenshots/02_2년여정.png" width="150"> | <img src="app/screenshots/03_줄다리기.png" width="150"> | <img src="app/screenshots/04_만기이후.png" width="150"> | <img src="app/screenshots/05_방어막.png" width="150"> |
