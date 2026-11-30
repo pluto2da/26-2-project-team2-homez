@@ -6,7 +6,7 @@
 > 재계약·이사 결정까지 돕는 서비스를 만들었습니다.
 
 - **팀** 전세역전
-- **서비스** 지켜줘! 홈즈 →(https://team2homez.netlify.app/)
+- **서비스** 지켜줘! 홈즈 →[바로 써보기](https://team2homez.netlify.app/)
 
 <br>
 
