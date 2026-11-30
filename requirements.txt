@@ -1,0 +1,12 @@
+# Google Colab (Python 3) 기준
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+openpyxl
+python-calamine
+lightgbm
+shap
+scikit-learn
